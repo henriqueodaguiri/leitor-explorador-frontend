@@ -1,0 +1,67 @@
+.rating-scale {
+  display: flex;
+  justify-content: center;
+  gap: 16px; /* Mais espaçamento entre os botões */
+  margin-top: 15px;
+  flex-wrap: wrap;
+}
+
+.rating-option {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Esconde o input original */
+.rating-radio-input {
+  position: absolute;
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+/* Botão circular */
+.rating-button {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  border: 2px solid #d1d5db; /* cinza claro */
+  background-color: #ffffff;
+  color: #4b5563; /* cinza escuro */
+  font-weight: 600;
+  font-size: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+}
+
+/* Hover */
+.rating-option:hover .rating-button {
+  border-color: #6366f1;
+  background-color: #f3f4ff;
+}
+
+/* Selecionado */
+.rating-radio-input:checked + .rating-button {
+  background: linear-gradient(to right, #6366f1, #8b5cf6);
+  color: #fff;
+  border-color: #6366f1;
+  box-shadow: 0 4px 10px rgba(99, 102, 241, 0.4);
+  transform: scale(1.05);
+}
+
+/* Responsivo */
+@media (max-width: 600px) {
+  .rating-button {
+    width: 40px;
+    height: 40px;
+    font-size: 0.9rem;
+  }
+  .rating-scale {
+    gap: 10px;
+  }
+}
