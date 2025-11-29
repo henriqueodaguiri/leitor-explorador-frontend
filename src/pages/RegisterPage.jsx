@@ -80,7 +80,7 @@ const RegisterPage = () => {
     setCarregando(true);
     
     try {
-      const response = await fetch("http://https://leitor-explorador-backend.onrender.com/api/auth/registrar", {
+      const response = await fetch("http://https://leitor-explorador-backend-1.onrender.com/api/auth/registrar", {
         method: "POST",
         headers: {
           "Content-Type": "application/json",

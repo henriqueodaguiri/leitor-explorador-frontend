@@ -34,7 +34,7 @@ const LoginPage = () => {
     setErro("");
 
     try {
-      const response = await fetch("http://https://leitor-explorador-backend.onrender.com/api/auth/login", {
+      const response = await fetch("http://https://leitor-explorador-backend-1.onrender.com/api/auth/login", {
         method: "POST",
         headers: {
           "Content-Type": "application/json",

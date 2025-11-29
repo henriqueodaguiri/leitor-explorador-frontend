@@ -79,7 +79,7 @@ function ProfilePage() {
     setCarregando(true);
 
     try {
-      const response = await fetch('http://https://leitor-explorador-backend.onrender.com/api/auth/perfil', {
+      const response = await fetch('http://https://leitor-explorador-backend-1.onrender.com/api/auth/perfil', {
         method: 'PUT',
         headers: {
           'Content-Type': 'application/json',
@@ -116,7 +116,7 @@ function ProfilePage() {
     setCarregando(true);
 
     try {
-      const response = await fetch('http://https://leitor-explorador-backend.onrender.com/api/auth/alterar-senha', {
+      const response = await fetch('http://https://leitor-explorador-backend-1.onrender.com/api/auth/alterar-senha', {
         method: 'PUT',
         headers: {
           'Content-Type': 'application/json',
@@ -160,7 +160,7 @@ function ProfilePage() {
     setCarregando(true);
 
     try {
-      const response = await fetch('http://https://leitor-explorador-backend.onrender.com/api/auth/conta', {
+      const response = await fetch('http://https://leitor-explorador-backend-1.onrender.com/api/auth/conta', {
         method: 'DELETE',
         headers: {
           'Authorization': `Bearer ${localStorage.getItem('token')}`
