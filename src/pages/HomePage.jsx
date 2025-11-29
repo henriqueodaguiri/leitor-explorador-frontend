@@ -29,7 +29,7 @@ function HomePage() {
         setUsuario(userData);
 
         // Buscar estatísticas das avaliações
-        const response = await fetch('http://localhost:3001/api/avaliacoes/estatisticas', {
+        const response = await fetch('http://https://leitor-explorador-backend.onrender.com/api/avaliacoes/estatisticas', {
           method: 'GET',
           headers: {
             'Authorization': `Bearer ${token}`,

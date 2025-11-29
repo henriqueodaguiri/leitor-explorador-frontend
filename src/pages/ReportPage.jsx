@@ -24,7 +24,7 @@ function ReportPage() {
           return;
         }
 
-        const response = await fetch('http://localhost:3001/api/avaliacoes', {
+        const response = await fetch('http://https://leitor-explorador-backend.onrender.com/api/avaliacoes', {
           method: 'GET',
           headers: {
             'Authorization': `Bearer ${token}`,
