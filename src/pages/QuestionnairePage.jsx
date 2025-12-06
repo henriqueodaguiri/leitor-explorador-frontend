@@ -72,7 +72,7 @@ const handleSubmit = async (event) => {
     };
 
     // Enviar para o backend
-    const response = await fetch('http://https://leitor-explorador-backend-1.onrender.com/api/avaliacoes', {
+    const response = await fetch('https://leitor-explorador-backend-1.onrender.com/api/avaliacoes', {
       method: 'POST',
       headers: {
         'Content-Type': 'application/json',
